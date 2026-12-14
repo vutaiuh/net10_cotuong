@@ -1,0 +1,22 @@
+﻿<Window x:Class="WPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPF"
+        xmlns:skia="clr-namespace:SkiaSharp.Views.WPF;assembly=SkiaSharp.Views.WPF"
+        mc:Ignorable="d"
+        Title="WPF + Skia" Height="860" Width="1000" WindowStartupLocation="CenterScreen">
+    <DockPanel>
+        <Border x:Name="bdTieuDe" DockPanel.Dock="Top" Padding="12,10" Background="#2B1B0E">
+            <DockPanel>
+                <Button DockPanel.Dock="Right" Content="Ván mới" Padding="12,4" Click="btnVanMoi_Click"/>
+                <Button DockPanel.Dock="Right" Content="Đi lại" Padding="12,4" Margin="0,0,8,0" Click="btnDiLai_Click"/>
+                <TextBlock x:Name="lblTieuDe" Text="Co Tuong" Foreground="#FF3D94AC" FontSize="22" FontWeight="Bold" HorizontalAlignment="Center"  />
+            </DockPanel>
+        </Border>
+        <ListBox x:Name="lstLichSu" DockPanel.Dock="Right" Width="240"
+                 Background="#2B1B0E" Foreground="#F2D19A" BorderThickness="0" FontSize="14"/>
+        <skia:SKElement x:Name="skBanCo" PaintSurface="skBanCo_PaintSurface"/>
+    </DockPanel>
+</Window>
